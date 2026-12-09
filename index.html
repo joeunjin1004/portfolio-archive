@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PORTFOLIO — 바이브코딩 · 홈페이지·블로그 · 디자인</title>
+  <meta name="description" content="바이브코딩, 홈페이지·블로그 구축, 시각·UI 디자인 작업을 한곳에 담은 크리에이터 포트폴리오입니다." />
+
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">본문 바로가기</a>
+
+  <!-- 1. Global Fixed Header -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="brand-mark" aria-label="포트폴리오 홈으로 이동">
+        <span class="brand-name">PORTFOLIO</span>
+        <span class="brand-sub">ARCHIVE ’26</span>
+      </a>
+
+      <nav class="header-nav" aria-label="주요 메뉴">
+        <a href="index.html" class="nav-link is-active" aria-current="page">Home</a>
+        <a href="vibe-coding.html" class="nav-link">바이브코딩</a>
+        <a href="web-blog.html" class="nav-link">홈페이지·블로그</a>
+        <a href="design.html" class="nav-link">디자인</a>
+        <a href="#contact" class="nav-pill-cta">Inquiry</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-drawer">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer-nav" aria-label="모바일 메뉴">
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="vibe-coding.html" class="mobile-nav-link">바이브코딩</a>
+      <a href="web-blog.html" class="mobile-nav-link">홈페이지·블로그</a>
+      <a href="design.html" class="mobile-nav-link">디자인</a>
+      <a href="#contact" class="mobile-nav-link">Inquiry</a>
+    </nav>
+  </div>
+
+  <!-- Floating Glassmorphic Dock -->
+  <aside class="floating-dock" aria-label="빠른 탐색">
+    <a href="#categories" class="dock-pill" aria-label="카테고리별 포트폴리오 바로가기">
+      <span class="dock-dot" aria-hidden="true"></span>
+      <span>3 Categories</span>
+    </a>
+    <button type="button" class="dock-top-btn" id="scroll-top-btn" aria-label="맨 위로 이동">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M8 13V3M8 3L3.5 7.5M8 3L12.5 7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </aside>
+
+  <main id="main-content">
+    <!-- 2. Full-Bleed Cinematic Hero -->
+    <section class="hero-section" id="hero" aria-label="메인 비주얼">
+      <div class="hero-media">
+        <img
+          src="assets/hero.jpg"
+          alt="절제된 콘크리트 벽면과 자연광이 교차하는 미니멀 건축 갤러리 공간"
+          class="hero-img"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal">VIBE CODING · WEBSITE &amp; BLOG · DESIGN</p>
+        <h1 class="hero-title reveal delay-1">
+          Build, Publish,<br />
+          <span class="font-en-italic">Design</span> with Clarity.
+        </h1>
+        <p class="hero-subtitle reveal delay-2">
+          AI와 함께 빠르게 구현하는 바이브코딩부터 브랜드 홈페이지·블로그 구축,<br class="hide-mobile" />
+          그리고 정제된 시각 디자인까지 그동안의 작업을 세 분야로 정리했습니다.
+        </p>
+
+        <div class="hero-actions reveal delay-3">
+          <a href="vibe-coding.html" class="btn-glass-pill">
+            <span>바이브코딩</span>
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M3 7H11M11 7L7.5 3.5M11 7L7.5 10.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="web-blog.html" class="btn-ghost-light-pill">홈페이지·블로그</a>
+          <a href="design.html" class="btn-ghost-light-pill">디자인</a>
+        </div>
+      </div>
+
+      <a href="#philosophy" class="hero-scroll-cue" aria-label="아래로 스크롤">
+        <span class="scroll-cue-label">SCROLL</span>
+        <span class="scroll-cue-arrow" aria-hidden="true">
+          <svg width="16" height="24" viewBox="0 0 16 24" fill="none">
+            <path d="M8 2V20M8 20L3 15M8 20L13 15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </a>
+    </section>
+
+    <!-- 3. Editorial Statement (720px Centered Column) -->
+    <section class="section-editorial" id="philosophy" aria-labelledby="philosophy-heading">
+      <div class="container-narrow">
+        <h4 class="section-label reveal">01 / OVERVIEW</h4>
+        <h2 id="philosophy-heading" class="section-heading-center reveal delay-1">
+          기획과 디자인, 그리고 실제 구현까지<br />하나의 흐름으로 연결합니다.
+        </h2>
+        <p class="editorial-body reveal delay-2">
+          아이디어를 빠르게 작동하는 프로덕트로 만드는 <strong>바이브코딩</strong>,
+          콘텐츠와 브랜드가 오래 머무는 <strong>홈페이지·블로그</strong>,
+          그리고 메시지의 첫인상을 결정하는 <strong>디자인</strong> 작업을 목적에 맞게 나누어 아카이빙했습니다.
+        </p>
+
+        <div class="metrics-strip reveal delay-3" aria-label="카테고리 요약">
+          <div class="metric-item">
+            <span class="metric-value font-en">01</span>
+            <span class="metric-label">Vibe Coding</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value font-en">02</span>
+            <span class="metric-label">Website &amp; Blog</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value font-en">03</span>
+            <span class="metric-label">Visual Design</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 3-Category Directory Cards -->
+    <section class="section-works" id="categories" aria-labelledby="categories-heading">
+      <div class="container-wide">
+        <div class="section-header-row">
+          <div class="reveal">
+            <h4 class="section-label align-left">02 / PORTFOLIO CATEGORIES</h4>
+            <h2 id="categories-heading" class="section-heading-left">분야별 포트폴리오</h2>
+          </div>
+        </div>
+
+        <div class="category-grid">
+          <!-- Category 01: 바이브코딩 -->
+          <a href="vibe-coding.html" class="category-card reveal">
+            <div class="category-card-media">
+              <img src="assets/work-4.jpg" alt="바이브코딩 프로젝트 대표 비주얼" loading="lazy" />
+              <span class="category-card-count">03 Projects</span>
+            </div>
+            <div class="category-card-body">
+              <span class="category-card-eyebrow">01 / VIBE CODING</span>
+              <h3 class="category-card-title">바이브코딩</h3>
+              <p class="category-card-desc">
+                AI 협업 워크플로우로 기획부터 배포까지 빠르게 구현한 웹 앱, 자동화 툴, 인터랙티브 프로토타입 작업물입니다.
+              </p>
+              <div class="category-card-footer">
+                <span>AI Web App · Automation · MVP</span>
+                <span aria-hidden="true">보기 →</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Category 02: 홈페이지·블로그 -->
+          <a href="web-blog.html" class="category-card reveal delay-1">
+            <div class="category-card-media">
+              <img src="assets/work-1.jpg" alt="홈페이지 및 블로그 프로젝트 대표 비주얼" loading="lazy" />
+              <span class="category-card-count">03 Projects</span>
+            </div>
+            <div class="category-card-body">
+              <span class="category-card-eyebrow">02 / WEBSITE &amp; BLOG</span>
+              <h3 class="category-card-title">홈페이지·블로그</h3>
+              <p class="category-card-desc">
+                브랜드 공식 홈페이지, 반응형 랜딩페이지, 블로그 스킨 커스터마이징 및 SEO 최적화 구축 사례를 모았습니다.
+              </p>
+              <div class="category-card-footer">
+                <span>Brand Site · Blog Skin · SEO</span>
+                <span aria-hidden="true">보기 →</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Category 03: 디자인 -->
+          <a href="design.html" class="category-card reveal delay-2">
+            <div class="category-card-media">
+              <img src="assets/work-3.jpg" alt="디자인 프로젝트 대표 비주얼" loading="lazy" />
+              <span class="category-card-count">03 Projects</span>
+            </div>
+            <div class="category-card-body">
+              <span class="category-card-eyebrow">03 / DESIGN</span>
+              <h3 class="category-card-title">디자인</h3>
+              <p class="category-card-desc">
+                브랜드 아이덴티티, UI/UX 화면 설계, 에디토리얼·상세페이지 및 그래픽 아트워크 작업물을 정리했습니다.
+              </p>
+              <div class="category-card-footer">
+                <span>Brand · UI/UX · Editorial</span>
+                <span aria-hidden="true">보기 →</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Visual Archive Carousel (Dark Contrast Section) -->
+    <section class="section-archive" id="archive" aria-labelledby="archive-heading">
+      <div class="container-wide">
+        <div class="archive-header">
+          <div class="reveal">
+            <h4 class="section-label align-left on-dark">03 / VISUAL HIGHLIGHTS</h4>
+            <h2 id="archive-heading" class="section-heading-left on-dark">대표 작업 하이라이트</h2>
+          </div>
+
+          <div class="carousel-controls reveal delay-1">
+            <span class="carousel-counter font-en" id="carousel-counter" aria-live="polite">01 / 04</span>
+            <div class="carousel-btn-group">
+              <button type="button" class="carousel-circle-btn" id="carousel-prev" aria-label="이전 슬라이드">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M10 3.5L5.5 8L10 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <button type="button" class="carousel-circle-btn" id="carousel-next" aria-label="다음 슬라이드">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-viewport reveal delay-2" id="carousel-viewport" tabindex="0" aria-roledescription="carousel" aria-label="대표 작업 슬라이더">
+          <div class="carousel-track" id="carousel-track">
+            <figure class="carousel-slide">
+              <div class="slide-frame">
+                <img src="assets/work-4.jpg" alt="바이브코딩 인터랙티브 웹 앱 쇼케이스" loading="lazy" />
+              </div>
+              <figcaption class="slide-caption">
+                <span class="caption-index font-en">VIBE CODING</span>
+                <span class="caption-text">AI Workflow Web App &amp; Interactive Utility</span>
+              </figcaption>
+            </figure>
+
+            <figure class="carousel-slide">
+              <div class="slide-frame">
+                <img src="assets/work-1.jpg" alt="브랜드 홈페이지 및 블로그 구축 쇼케이스" loading="lazy" />
+              </div>
+              <figcaption class="slide-caption">
+                <span class="caption-index font-en">WEBSITE &amp; BLOG</span>
+                <span class="caption-text">Minimal Brand Flagship &amp; Editorial Blog Publishing</span>
+              </figcaption>
+            </figure>
+
+            <figure class="carousel-slide">
+              <div class="slide-frame">
+                <img src="assets/work-3.jpg" alt="브랜드 아이덴티티 및 에디토리얼 디자인 쇼케이스" loading="lazy" />
+              </div>
+              <figcaption class="slide-caption">
+                <span class="caption-index font-en">DESIGN</span>
+                <span class="caption-text">Brand Identity, Monograph Grid &amp; Visual System</span>
+              </figcaption>
+            </figure>
+
+            <figure class="carousel-slide">
+              <div class="slide-frame">
+                <img src="assets/work-2.jpg" alt="모바일 UI/UX 프로덕트 디자인 쇼케이스" loading="lazy" />
+              </div>
+              <figcaption class="slide-caption">
+                <span class="caption-index font-en">UI / UX</span>
+                <span class="caption-text">Mobile Product Experience &amp; Motion Prototype</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Capabilities Across 3 Tracks -->
+    <section class="section-capabilities" id="capabilities" aria-labelledby="capabilities-heading">
+      <div class="container-wide">
+        <div class="capabilities-layout">
+          <div class="capabilities-intro reveal">
+            <h4 class="section-label align-left">04 / CAPABILITIES</h4>
+            <h2 id="capabilities-heading" class="section-heading-left">작업 영역 &amp; 도구</h2>
+            <p class="capabilities-lead">
+              세 가지 영역을 넘나들며 아이디어의 검증, 온라인 공간 구축, 시각적 완성도를
+              일관된 기준으로 풀어냅니다.
+            </p>
+          </div>
+
+          <div class="capabilities-content">
+            <div class="cap-block reveal delay-1">
+              <h3 class="cap-block-title font-en">Three Tracks</h3>
+              <ul class="dense-list">
+                <li class="dense-row">
+                  <span class="dense-key">바이브코딩</span>
+                  <span class="dense-val">AI 기반 웹 앱 MVP, 업무 자동화 스크립트, 인터랙티브 도구 개발 및 배포</span>
+                </li>
+                <li class="dense-row">
+                  <span class="dense-key">홈페이지·블로그</span>
+                  <span class="dense-val">반응형 브랜드 홈페이지, 랜딩페이지, 티스토리·워드프레스·네이버 블로그 브랜딩 및 SEO</span>
+                </li>
+                <li class="dense-row">
+                  <span class="dense-key">디자인</span>
+                  <span class="dense-val">브랜드 아이덴티티, UI/UX 설계, 상세페이지·카드뉴스·에디토리얼 그래픽</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="cap-block reveal delay-2">
+              <h3 class="cap-block-title font-en">Core Stack</h3>
+              <ul class="dense-list">
+                <li class="dense-row">
+                  <span class="dense-key">AI &amp; Code</span>
+                  <span class="dense-val">HTML / CSS / JavaScript, React / Next.js, Python, Cursor, Antigravity</span>
+                </li>
+                <li class="dense-row">
+                  <span class="dense-key">Web &amp; CMS</span>
+                  <span class="dense-val">WordPress, Tistory, Naver Blog, Framer, Notion, Vercel / Netlify</span>
+                </li>
+                <li class="dense-row">
+                  <span class="dense-key">Design Tools</span>
+                  <span class="dense-val">Figma, Adobe Photoshop, Illustrator, After Effects</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact / Inquiry Form -->
+    <section class="section-contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container-narrow">
+        <h4 class="section-label reveal">05 / INQUIRY</h4>
+        <h2 id="contact-heading" class="section-heading-center reveal delay-1">
+          프로젝트 협업이나 제작 문의가<br />필요하신가요?
+        </h2>
+        <p class="contact-lead reveal delay-2">
+          바이브코딩 프로토타입, 홈페이지·블로그 구축, 디자인 작업 모두 편하게 문의해 주세요.<br />
+          내용을 남겨주시면 확인 후 빠르게 답변드리겠습니다.
+        </p>
+
+        <form class="inquiry-form reveal delay-3" id="inquiry-form" novalidate>
+          <fieldset class="form-fieldset">
+            <legend class="form-label">문의 분야 (복수 선택 가능)</legend>
+            <div class="scope-pills">
+              <label class="scope-pill">
+                <input type="checkbox" name="scope" value="바이브코딩" checked />
+                <span>바이브코딩</span>
+              </label>
+              <label class="scope-pill">
+                <input type="checkbox" name="scope" value="홈페이지·블로그" />
+                <span>홈페이지·블로그</span>
+              </label>
+              <label class="scope-pill">
+                <input type="checkbox" name="scope" value="디자인" />
+                <span>디자인</span>
+              </label>
+              <label class="scope-pill">
+                <input type="checkbox" name="scope" value="통합 프로젝트" />
+                <span>통합 프로젝트</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="sender-name" class="form-label">성함 / 담당자명 *</label>
+              <input type="text" id="sender-name" name="name" class="input-sharp" placeholder="홍길동" required autocomplete="name" />
+            </div>
+            <div class="form-field">
+              <label for="sender-email" class="form-label">이메일 *</label>
+              <input type="email" id="sender-email" name="email" class="input-sharp" placeholder="hello@example.com" required autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="project-brief" class="form-label">프로젝트 개요 및 일정 *</label>
+            <textarea id="project-brief" name="brief" class="textarea-sharp" placeholder="원하시는 작업 내용, 참고 링크, 예상 일정 등을 자유롭게 적어주세요." required></textarea>
+          </div>
+
+          <div class="form-submit-row">
+            <button type="submit" class="btn-sharp-primary">문의 보내기</button>
+            <a href="mailto:hello@portfolio.kr" class="btn-sharp-outline">hello@portfolio.kr</a>
+          </div>
+
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Minimal Dark Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container-wide footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo font-en">PORTFOLIO</span>
+        <p class="footer-note">Vibe Coding · Website &amp; Blog · Design Archive</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="vibe-coding.html" class="footer-link">바이브코딩</a>
+        <a href="web-blog.html" class="footer-link">홈페이지·블로그</a>
+        <a href="design.html" class="footer-link">디자인</a>
+        <a href="#contact" class="footer-link">문의하기</a>
+      </div>
+    </div>
+
+    <div class="container-wide footer-bottom">
+      <p class="copyright">© 2026 Portfolio Archive. All rights reserved.</p>
+      <a href="#hero" class="footer-top-link">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
